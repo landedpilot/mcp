@@ -1,0 +1,34 @@
+{
+  "name": "@landedpilot/mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency stdio MCP bridge for LandedPilot (2026 US Tariff, Landed Cost, and Amazon FBA/Shopify/TikTok True Net Margin).",
+  "type": "module",
+  "bin": {
+    "landedpilot-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tariff",
+    "usitc",
+    "hts",
+    "landed-cost",
+    "amazon-fba",
+    "ecommerce",
+    "shopify",
+    "tiktok-shop"
+  ],
+  "license": "MIT",
+  "homepage": "https://landedpilot.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/landedpilot/mcp.git"
+  }
+}
