@@ -1,7 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.landedpilot/mcp",
-  "description": "Deterministic 2026 US Post-De-Minimis tariff, FOB landed cost, and Amazon FBA/Shopify/TikTok true net margin calculator.",
+  "title": "LandedPilot",
+  "description": "2026 US tariff, FOB landed cost & Amazon FBA/Shopify/TikTok true net margin calculator.",
+  "websiteUrl": "https://landedpilot.com",
   "repository": {
     "url": "https://github.com/landedpilot/mcp",
     "source": "github"
